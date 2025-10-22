@@ -3,7 +3,7 @@ import discord
 from discord.ext import commands
 from discord import FFmpegPCMAudio
 
-TOKEN = os.environ.get("DISCORD_TOKEN")
+TOKEN = os.environ.get("MTQxMzczNjg1NDkwMDk2OTYwNA.GoidQA.Z2zPsxG5KkBCnhgAroEKNdQ_326TuUFf4q-b7E")
 GUILD_ID = int(os.environ.get("GUILD_ID"))
 VOICE_CHANNEL_ID = int(os.environ.get("VOICE_CHANNEL_ID"))
 
